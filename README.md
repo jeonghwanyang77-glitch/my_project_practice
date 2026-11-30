@@ -1,2 +1,2 @@
 # my_project_practice
-git 혼자서 연
+git 혼자서 연습
